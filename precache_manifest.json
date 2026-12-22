@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.6f58390e.bin",
+      "hash": "6f58390e",
+      "size": 116,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.4c67b2bf.json",
+      "hash": "4c67b2bf",
+      "size": 158,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.69ce56d0.json",
+      "hash": "69ce56d0",
+      "size": 176,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.e4f20853",
+      "hash": "e4f20853",
+      "size": 1365764,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.2f600b06.otf",
+      "hash": "2f600b06",
+      "size": 4676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/fallback/Roboto-Regular.79e85140.ttf",
+      "hash": "79e85140",
+      "size": 171676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.js",
+      "hash": "b836e30a",
+      "size": 86270,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.wasm",
+      "hash": "e269e717",
+      "size": 5463539,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.js",
+      "hash": "02e82120",
+      "size": 63987,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.wasm",
+      "hash": "eee8d996",
+      "size": 3612593,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.js",
+      "hash": "545e678b",
+      "size": 64100,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.wasm",
+      "hash": "7f038b46",
+      "size": 5232730,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.js",
+      "hash": "6a95972e",
+      "size": 76114,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.wasm",
+      "hash": "01f0337c",
+      "size": 3753480,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.js",
+      "hash": "7a8fd95f",
+      "size": 59634,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.wasm",
+      "hash": "01d9aac3",
+      "size": 3604775,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "b62afb96",
+      "size": 614,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "4ce3ca23",
+      "size": 14684,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "9bc84cbb",
+      "size": 7730,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "ae60dc97",
+      "size": 17086,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "b56bf4f1",
+      "size": 4315,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "88c339ff",
+      "size": 8586,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "ba90bf2f",
+      "size": 2417,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.2218728b.js",
+      "hash": "2218728b",
+      "size": 2699231,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "7e81b9dc",
+      "size": 835,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "c5ceac75",
+      "size": 100,
+      "urlHashed": false
+    }
+  ]
+}
